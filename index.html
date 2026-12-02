@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>F&amp;F HAIR STYLES｜台中預約制髮廊</title>
+<meta name="description" content="F&F HAIR STYLES｜台中完全預約制髮廊。女生客人預約 Frida、男生客人預約 Fat。北區育強店、南屯彼時店。LINE 線上預約 @ffreserve。">
+<meta property="og:title" content="F&F HAIR STYLES｜台中預約制髮廊">
+<meta property="og:description" content="完全預約制，女生找 Frida、男生找 Fat。北區育強店・南屯彼時店。">
+<meta property="og:image" content="img/ff-retro.jpg">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Josefin+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style id="ff-style">
+/* Layout: 一張「頭髮散步地圖」——整頁是一條路線，七個站點各自是一大塊顆粒感色塊（舊紙米、鐵窗綠、紅磚、老招牌黃），
+   站名用手寫感楷體，路線圖導覽讓人隨時知道自己在第幾站。 */
+:root{
+  --paper:#f2ebdd; --paper-2:#e8dfcc; --card:#fbf7ee;
+  --ink:#27231f; --ink-2:#5a5249;
+  --brick:#b4543a; --mint:#a9cbbb; --mustard:#e2b44b; --blue:#2e4a73;
+  --line:#cbbfa8; --line-green:#06c755;
+  --f-hand:"LXGW WenKai TC","Kaiti TC","BiauKai","DFKai-SB",serif;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --f-latin:"Josefin Sans","Futura","Century Gothic",sans-serif;
+  --gl:max(18px, env(safe-area-inset-left, 0px));
+  --gr:max(18px, env(safe-area-inset-right, 0px));
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  color-scheme:light;
+}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ffx *{transition:none!important}}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.85;letter-spacing:.02em;margin:0;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--ink)}
+.ffx *{box-sizing:border-box}
+.ffx a{color:inherit}
+.ffx img{max-width:100%;display:block}
+.ffx :focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.ffx .wrap{max-width:1080px;margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
+.ffx .grain{position:relative;isolation:isolate}
+.ffx .grain::after{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.32;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
+
+/* 按鈕：只有兩種，一看就知道能按 */
+.ffx .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 20px 12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;letter-spacing:.06em;border:2px solid var(--ink);background:var(--ink);color:var(--card);transition:transform .15s,box-shadow .15s;box-shadow:3px 3px 0 var(--ink);white-space:nowrap;cursor:pointer;font-family:var(--f-body)}
+.ffx .btn::after{content:"→";font-family:var(--f-latin);font-weight:700}
+.ffx .btn:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.ffx .btn.out{background:var(--card);color:var(--ink)}
+.ffx .btn.line{background:var(--line-green);color:#fff}
+.ffx .btn.sm{padding:8px 14px 8px 16px;font-size:.85rem}
+.ffx .btns{display:flex;flex-wrap:wrap;gap:12px}
+.ffx .c-ink .btn.out,.ffx .c-brick .btn.out{background:transparent;color:var(--card);border-color:var(--card);box-shadow:3px 3px 0 var(--card)}
+.ffx .c-ink .btn,.ffx .c-brick .btn{box-shadow:3px 3px 0 var(--card)}
+.ffx .c-ink .paper-card .btn,.ffx .c-brick .paper-card .btn{box-shadow:3px 3px 0 var(--ink)}
+
+/* 頂部：店名＋路線圖 */
+.ffx .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--ink);color:var(--card)}
+.ffx .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:52px}
+.ffx .logo{font-family:var(--f-latin);font-weight:600;letter-spacing:.2em;font-size:1rem;text-decoration:none;white-space:nowrap}
+.ffx .logo span{font-weight:400;letter-spacing:.3em;font-size:.62rem;opacity:.7;margin-left:8px}
+.ffx .top .btn{padding:6px 12px 6px 14px;font-size:.8rem;box-shadow:none;border-color:var(--line-green)}
+.ffx .route{background:var(--paper-2);border-bottom:2px solid var(--ink);color:var(--ink)}
+.ffx .route ol{list-style:none;margin:0 auto;display:flex;overflow-x:auto;scrollbar-width:none;max-width:1080px;padding:0 var(--gr) 0 var(--gl)}
+.ffx .route ol::-webkit-scrollbar{display:none}
+.ffx .route li{flex:1 0 auto;position:relative}
+.ffx .route li::before{content:"";position:absolute;top:19px;left:0;right:0;height:3px;background:var(--ink)}
+.ffx .route li:first-child::before{left:50%}.ffx .route li:last-child::before{right:50%}
+.ffx .route a{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 12px 8px;text-decoration:none;min-width:64px}
+.ffx .route a i{width:16px;height:16px;border-radius:50%;background:var(--paper-2);border:3px solid var(--ink);transition:background .2s,transform .2s}
+.ffx .route a span{font-size:.78rem;font-weight:500;white-space:nowrap}
+.ffx .route a.on i{background:var(--brick);transform:scale(1.25)}
+.ffx .route a.on span{color:var(--brick);font-weight:700}
+
+/* 站點標頭 */
+.ffx .stop{padding-block:clamp(56px,9vw,104px)}
+.ffx .stop-head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;align-items:end;margin-bottom:clamp(28px,5vw,48px)}
+.ffx .stop-no{grid-row:span 2;display:grid;place-items:center;width:clamp(68px,11vw,100px);aspect-ratio:1;border-radius:50%;border:3px solid currentColor;font-family:var(--f-latin);font-weight:700;line-height:1;text-align:center}
+.ffx .stop-no small{display:block;font-size:.6rem;letter-spacing:.2em}
+.ffx .stop-no b{display:block;font-size:clamp(1.7rem,4vw,2.5rem);margin-top:2px}
+.ffx .stop-head h2{font-family:var(--f-hand);font-weight:700;font-size:clamp(1.9rem,5.2vw,3.2rem);line-height:1.15;margin:0;letter-spacing:.06em}
+.ffx .stop-head p{margin:0;max-width:34em;opacity:.85}
+.ffx .c-paper{background:var(--paper)} .ffx .c-mint{background:var(--mint)} .ffx .c-mustard{background:var(--mustard)}
+.ffx .c-brick{background:var(--brick);color:var(--card)} .ffx .c-ink{background:var(--ink);color:var(--card)}
+.ffx .next{display:flex;align-items:center;gap:12px;margin-top:clamp(40px,6vw,64px);font-size:.85rem;font-weight:500;text-decoration:none;opacity:.8}
+.ffx .next::before{content:"";flex:1;border-top:3px dashed currentColor;opacity:.5}
+.ffx .paper-card{background:var(--card);color:var(--ink);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(39,35,31,.9)}
+
+/* 首頁 */
+.ffx .hero{background:var(--mustard);padding-block:clamp(36px,6vw,72px) clamp(56px,8vw,96px);overflow:hidden}
+.ffx .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ffx .hero-text{container-type:inline-size;min-width:0}
+.ffx .eyebrow{font-family:var(--f-latin);font-weight:700;letter-spacing:.3em;font-size:.78rem}
+/* 標題每一行固定不換行，字級依欄寬自動縮放，任何手機都排得一樣 */
+.ffx .hero h1{font-family:var(--f-hand);font-weight:700;margin:.35em 0 .55em;line-height:1.35;letter-spacing:.02em;font-size:min(2.6rem, calc(80vw / var(--len, 11)));font-size:min(3.3rem, calc(94cqi / var(--len, 11)))}
+.ffx .hero h1 span{display:block;white-space:nowrap}
+.ffx .hero .sub{font-size:1.02rem;max-width:30em;margin:0 0 28px}
+.ffx .photo{position:relative;margin:0}
+.ffx .photo img{width:100%;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.ffx .photo figcaption{font-family:var(--f-hand);font-size:.95rem;margin-top:14px}
+.ffx .tape{position:absolute;top:-14px;left:50%;width:110px;height:28px;margin-left:-55px;background:rgba(251,247,238,.75);transform:rotate(-3deg);border:1px solid rgba(39,35,31,.15);z-index:1}
+.ffx .stamp{position:absolute;right:-10px;bottom:46px;width:100px;aspect-ratio:1;border-radius:50%;background:var(--brick);color:var(--card);display:grid;place-items:center;text-align:center;font-family:var(--f-latin);font-weight:700;font-size:.7rem;letter-spacing:.14em;line-height:1.4;transform:rotate(-12deg);border:2px dashed var(--card);outline:3px solid var(--brick)}
+.ffx .stamp b{display:block;font-size:1.45rem;letter-spacing:.04em}
+.ffx .quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border:2px solid var(--ink);background:var(--card)}
+.ffx .quick div{padding:14px;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.ffx .quick div + div{border-left:2px solid var(--ink)}
+.ffx .quick b{font-family:var(--f-hand);font-size:1.1rem;line-height:1.4}
+.ffx .quick small{font-size:.8rem;color:var(--ink-2);line-height:1.5}
+@media (max-width:860px){.ffx .hero-grid{grid-template-columns:1fr}.ffx .stamp{right:6px}}
+@media (max-width:560px){.ffx .quick{grid-template-columns:1fr}.ffx .quick div + div{border-left:0;border-top:2px solid var(--ink)}}
+
+/* 關於 */
+.ffx .about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px);align-items:center}
+.ffx .about-text p{margin:0 0 1em;max-width:30em}
+.ffx .about-text .motto{font-family:var(--f-hand);font-size:clamp(1.2rem,2.4vw,1.5rem);line-height:1.9;padding-left:18px;border-left:5px solid var(--brick)}
+.ffx .about-text .sign{font-family:var(--f-hand);font-size:1.12rem;color:var(--brick)}
+@media (max-width:860px){.ffx .about-grid{grid-template-columns:1fr}}
+
+/* 設計師 */
+.ffx .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,32px)}
+.ffx .person{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.ffx .person img{width:100%;height:100%;object-fit:cover;border-right:2px solid var(--ink);aspect-ratio:4/5}
+.ffx .person .body{padding:20px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ffx .person .for{align-self:flex-start;font-size:.82rem;font-weight:700;padding:2px 12px;border-radius:999px;background:var(--brick);color:var(--card)}
+.ffx .person.p1 .for{background:var(--blue)}
+.ffx .person h3{font-family:var(--f-latin);font-weight:700;font-size:2rem;margin:0;line-height:1;letter-spacing:.06em}
+.ffx .person ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.ffx .person li{padding:5px 0;border-top:1.5px dashed var(--line)}
+.ffx .person .btn{margin-top:auto;align-self:flex-start}
+@media (max-width:860px){.ffx .team{grid-template-columns:1fr}}
+@media (max-width:440px){.ffx .person{grid-template-columns:1fr}.ffx .person img{border-right:0;border-bottom:2px solid var(--ink);aspect-ratio:1}}
+
+/* 價目 */
+.ffx .feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:36px}
+.ffx .feat{padding:18px;border:2px solid var(--ink);background:var(--card)}
+.ffx .feat b{display:block;font-family:var(--f-hand);font-size:1.12rem;margin-bottom:4px}
+.ffx .feat span{font-size:.86rem;color:var(--ink-2);display:block;line-height:1.7}
+@media (max-width:860px){.ffx .feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ffx .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:-2px;position:relative;z-index:1}
+.ffx .tabs button{font:inherit;font-weight:700;font-size:.95rem;padding:10px 16px;border:2px solid var(--ink);border-bottom:0;border-radius:12px 12px 0 0;background:var(--paper-2);color:var(--ink);cursor:pointer}
+.ffx .tabs button[aria-selected="true"]{background:var(--card);padding-bottom:12px}
+.ffx .tabs button:not([aria-selected="true"]):hover{background:var(--mustard)}
+@media (max-width:520px){.ffx .tabs{gap:5px}.ffx .tabs button{padding:8px 10px;font-size:.84rem}}
+.ffx .menu{padding:clamp(22px,4vw,40px)}
+.ffx .svc-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,40px) clamp(28px,5vw,56px)}
+.ffx .svc h3{font-family:var(--f-hand);font-size:1.3rem;margin:0;padding-bottom:6px;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.ffx .svc h3 small{font-family:var(--f-body);font-size:.78rem;color:var(--ink-2);white-space:nowrap}
+.ffx .rows{list-style:none;margin:8px 0 0;padding:0}
+.ffx .rows li{display:flex;gap:10px;padding:4px 0;font-size:.95rem}
+.ffx .rows .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-8px)}
+.ffx .rows .p{font-family:var(--f-latin);font-weight:700;font-variant-numeric:tabular-nums;font-size:1.08rem}
+.ffx .incl{font-size:.84rem;margin:8px 0 0;color:var(--ink-2)}
+.ffx .notes{list-style:none;padding:0;margin:4px 0 0;font-size:.82rem;color:var(--ink-2)}
+.ffx .notes li::before{content:"＊";color:var(--brick)}
+.ffx .tag{display:inline-block;font-family:var(--f-body);font-size:.7rem;font-weight:700;padding:0 8px;border-radius:999px;margin-left:6px;vertical-align:4px;line-height:1.8;letter-spacing:0}
+.ffx .tag.off{background:var(--mustard)} .ffx .tag.no{background:var(--paper-2);color:var(--ink-2)}
+.ffx .tag.who{background:var(--brick);color:var(--card)} .ffx .tag.who.fat{background:var(--blue)}
+@media (max-width:720px){.ffx .svc-list{grid-template-columns:1fr}}
+.ffx .ruler{margin-top:32px;padding-top:18px;border-top:2px dashed var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.ffx .ruler b{font-family:var(--f-hand);font-size:1.05rem}
+.ffx .ruler ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font-size:.82rem;position:relative}
+.ffx .ruler ol::before{content:"";position:absolute;left:10%;right:10%;top:8px;height:3px;background:var(--ink)}
+.ffx .ruler li{position:relative;padding-top:24px}
+.ffx .ruler li::before{content:"";position:absolute;top:2px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--mustard);border:3px solid var(--ink)}
+@media (max-width:560px){.ffx .ruler{grid-template-columns:1fr}}
+
+/* 作品集 */
+.ffx .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.ffx .filters button{font:inherit;font-weight:700;font-size:.88rem;padding:7px 15px;border-radius:999px;border:2px solid var(--card);background:transparent;color:var(--card);cursor:pointer}
+.ffx .filters button small{font-family:var(--f-latin);opacity:.7;margin-left:4px}
+.ffx .filters button[aria-pressed="true"]{background:var(--mustard);border-color:var(--mustard);color:var(--ink)}
+.ffx .filters button:hover{border-color:var(--mustard)}
+.ffx .works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ffx .work{margin:0;background:var(--card);color:var(--ink);padding:8px 8px 0;transform:rotate(var(--r,0deg));transition:transform .2s}
+.ffx .work:hover{transform:rotate(0deg) translateY(-3px)}
+.ffx .work img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--paper-2)}
+.ffx .work figcaption{font-family:var(--f-hand);font-size:.95rem;padding:7px 2px 9px;line-height:1.4}
+.ffx .work figcaption span{display:block;font-family:var(--f-body);font-size:.7rem;font-weight:700;color:var(--brick)}
+@media (max-width:860px){.ffx .works{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.ffx .works{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.ffx .more{display:flex;justify-content:center;margin-top:26px}
+.ffx .works-foot{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:32px}
+
+/* 髮知識 */
+.ffx .know{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ffx .tip{padding:24px;display:flex;flex-direction:column;gap:8px}
+.ffx .tip .q{font-weight:700;font-size:.8rem;letter-spacing:.1em;color:var(--brick)}
+.ffx .tip h3{font-family:var(--f-hand);font-size:1.3rem;line-height:1.5;margin:0}
+.ffx .tip p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.ffx .tip .btn{margin-top:auto;align-self:flex-start}
+@media (max-width:720px){.ffx .know{grid-template-columns:1fr}}
+
+/* 店舖地圖 */
+.ffx .map-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,40px);align-items:start}
+.ffx .map{padding:10px}
+.ffx .map svg{display:block;width:100%;height:auto}
+.ffx .map .note{font-size:.75rem;color:var(--ink-2);margin:8px 4px 2px}
+.ffx .shops{display:flex;flex-direction:column;gap:18px}
+.ffx .shop{padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.ffx .shop h3{font-family:var(--f-hand);font-size:1.5rem;margin:0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.ffx .pin{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--brick);border:2px solid var(--ink)}
+.ffx .pin b{transform:rotate(45deg);color:var(--card);font-family:var(--f-latin);font-size:.85rem}
+.ffx .shop.s1 .pin{background:var(--blue)}
+.ffx .shop .badge{font-family:var(--f-body);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--mustard)}
+.ffx .shop dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0;font-size:.9rem}
+.ffx .shop dt{font-weight:700}
+.ffx .shop dd{margin:0;color:var(--ink-2)}
+@media (max-width:860px){.ffx .map-grid{grid-template-columns:1fr}}
+.ffx .sched{margin-top:28px}
+.ffx .sched h4{font-family:var(--f-hand);font-size:1.15rem;margin:0 0 8px}
+.ffx .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:2px solid var(--ink);background:var(--card);text-align:center;font-size:.8rem}
+.ffx .week div{padding:10px 2px;line-height:1.4}
+.ffx .week div + div{border-left:2px solid var(--ink)}
+.ffx .week b{display:block;font-family:var(--f-hand);font-size:1.15rem}
+.ffx .week .n{background:var(--brick);color:var(--card)}
+.ffx .week .s{background:var(--blue);color:var(--card)}
+.ffx .week .off{background:var(--paper-2);color:var(--ink-2)}
+.ffx .sched p{font-size:.86rem;margin:10px 0 0}
+
+/* 預約 */
+.ffx .tickets{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:t}
+.ffx .ticket{counter-increment:t;padding:20px 18px 18px;background:var(--card);color:var(--ink);border-radius:6px;-webkit-mask:radial-gradient(circle 10px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 10px at 0 50%,transparent 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 10px at 100% 50%,transparent 98%,#000) right/51% 100% no-repeat}
+.ffx .ticket::before{content:"STEP " counter(t);display:block;font-family:var(--f-latin);font-weight:700;font-size:.74rem;letter-spacing:.22em;color:var(--brick);border-bottom:2px dashed var(--line);padding-bottom:8px;margin-bottom:10px}
+.ffx .ticket h3{font-family:var(--f-hand);font-size:1.2rem;margin:0 0 4px}
+.ffx .ticket p{margin:0;font-size:.86rem;color:var(--ink-2)}
+@media (max-width:860px){.ffx .tickets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:440px){.ffx .tickets{grid-template-columns:1fr}}
+.ffx .accounts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.ffx .acct{padding:22px;display:flex;flex-direction:column;gap:8px}
+.ffx .acct .k{font-weight:700;font-size:.85rem}
+.ffx .acct .id{font-family:var(--f-latin);font-weight:700;font-size:1.6rem;letter-spacing:.04em}
+.ffx .acct p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.ffx .acct .btn{align-self:flex-start;margin-top:6px}
+.ffx .rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px;font-size:.88rem}
+.ffx .rules div{border-top:3px solid var(--card);padding-top:10px}
+.ffx .rules b{display:block;font-size:.98rem}
+@media (max-width:720px){.ffx .accounts,.ffx .rules{grid-template-columns:1fr}}
+
+/* 頁尾：店家資訊 */
+.ffx .foot{padding-block:clamp(48px,7vw,72px) 110px}
+.ffx .foot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,56px);align-items:start}
+.ffx .foot img{width:100%;border:2px solid var(--card)}
+.ffx .foot .logo{font-size:1.2rem;display:block;margin-bottom:14px}
+.ffx .info{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0;font-size:.92rem}
+.ffx .info dt{color:var(--mustard);font-weight:700;white-space:nowrap}
+.ffx .info dd{margin:0}
+.ffx .info a{text-decoration:none;border-bottom:1.5px solid rgba(251,247,238,.4)}
+.ffx .info a:hover{border-color:var(--mustard)}
+@media (max-width:720px){.ffx .foot-grid{grid-template-columns:1fr}}
+
+.ffx .fab{position:fixed;left:0;right:0;bottom:0;z-index:35;padding:10px var(--gr) calc(10px + env(safe-area-inset-bottom,0px)) var(--gl);background:var(--ink);display:none;gap:10px}
+.ffx .fab .btn{flex:1;box-shadow:none;padding:11px 10px}
+.ffx .fab .btn.out{background:transparent;color:var(--card);border-color:var(--card)}
+@media (max-width:760px){.ffx .fab{display:flex}.ffx .top .btn{display:none}}
+
+/* ---------- 後台（只有你看得到） ---------- */
+.ffx .adm-open{position:fixed;left:max(14px, env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--brick);color:var(--card);border:2px solid var(--ink);border-radius:999px;padding:10px 16px;font:700 .9rem var(--f-body);box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+@media (max-width:760px){.ffx .adm-open{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+.ffx .adm{position:fixed;inset:0;z-index:60;background:rgba(39,35,31,.45);display:flex;justify-content:flex-end}
+.ffx .adm-panel{width:min(560px,100%);height:100%;background:var(--paper);border-left:2px solid var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+.ffx .adm-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px max(16px,env(safe-area-inset-right,0px)) 10px 16px;background:var(--ink);color:var(--card)}
+.ffx .adm-head b{font-family:var(--f-hand);font-size:1.2rem}
+.ffx .adm-head button{background:none;border:2px solid var(--card);color:var(--card);border-radius:999px;padding:4px 12px;font:700 .85rem var(--f-body);cursor:pointer}
+.ffx .adm-tabs{display:flex;overflow-x:auto;gap:4px;padding:8px 12px;background:var(--paper-2);border-bottom:2px solid var(--ink);scrollbar-width:none}
+.ffx .adm-tabs button{flex:none;font:700 .85rem var(--f-body);padding:6px 12px;border-radius:999px;border:2px solid var(--ink);background:var(--card);cursor:pointer}
+.ffx .adm-tabs button[aria-pressed="true"]{background:var(--ink);color:var(--card)}
+.ffx .adm-body{flex:1;overflow-y:auto;padding:16px max(16px,env(safe-area-inset-right,0px)) 24px 16px;display:flex;flex-direction:column;gap:14px}
+.ffx .adm-body h5{font-family:var(--f-hand);font-size:1.1rem;margin:8px 0 0}
+.ffx .fld{display:flex;flex-direction:column;gap:4px;font-size:.82rem;font-weight:700}
+.ffx .fld input,.ffx .fld textarea,.ffx .fld select{font:400 .95rem var(--f-body);padding:8px 10px;border:2px solid var(--ink);border-radius:8px;background:var(--card);color:var(--ink);width:100%}
+.ffx .fld textarea{min-height:76px;resize:vertical}
+.ffx .fld .hint{font-weight:400;color:var(--ink-2);font-size:.75rem}
+.ffx .box{border:2px solid var(--ink);background:var(--card);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.ffx .box-h{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ffx .box-h b{font-size:.95rem}
+.ffx .mini{font:700 .78rem var(--f-body);padding:4px 10px;border-radius:999px;border:2px solid var(--ink);background:var(--card);cursor:pointer}
+.ffx .mini.del{border-color:var(--brick);color:var(--brick)}
+.ffx .chk{display:flex;flex-wrap:wrap;gap:6px}
+.ffx .chk label{font-size:.8rem;font-weight:500;display:flex;align-items:center;gap:4px;padding:2px 8px;border:1.5px solid var(--line);border-radius:999px}
+.ffx .wk{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px}
+.ffx .wk img{width:72px;aspect-ratio:4/5;object-fit:cover;border:2px solid var(--ink);border-radius:6px}
+.ffx .adm-foot{border-top:2px solid var(--ink);padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--paper-2)}
+.ffx .adm-foot .btn{box-shadow:none;padding:9px 14px;font-size:.85rem}
+.ffx .adm-msg{font-size:.82rem;flex-basis:100%;min-height:1.2em}
+.ffx .adm-msg.err{color:var(--brick);font-weight:700}
+</style>
+</head>
+<body>
+<div class="ffx" id="ffroot"><noscript><p style="padding:24px">F&amp;F HAIR STYLES｜台中北區育強街 137 號・南屯區文心南三路 996 巷 5 號｜電話 04-2237-0437｜LINE 預約 @ffreserve</p></noscript></div>
+<script>
+(function(){
+"use strict";
+const root = document.getElementById("ffroot");
+let DATA = null;
+const newFiles = {};       /* 還沒儲存的新照片：路徑 → Blob */
+const blobUrls = {};       /* 預覽用 */
+let dirty = false;
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money = n => "$" + Number(n).toLocaleString("en-US");
+const src = p => blobUrls[p] || p;
+const DAYS = ["一","二","三","四","五","六","日"];
+let priceCat = 0, workTag = "全部", showAll = false;
+
+function stopHead(n, title, lead){
+  return `<div class="stop-head"><div class="stop-no"><span><small>STOP</small><b>${String(n).padStart(2,"0")}</b></span></div><h2>${esc(title)}</h2><p>${esc(lead)}</p></div>`;
+}
+function next(href, label){ return `<a class="next" href="${href}">${esc(label)}</a>`; }
+
+function render(){
+  const D = DATA, C = D.contact;
+  const len = Math.max([...D.hero.line1].length, [...D.hero.line2].length, 6);
+  const fridaWeek = D.week.frida;
+  const tags = ["全部", ...D.workTags];
+  const counts = t => t==="全部" ? D.works.length : D.works.filter(w => (w.tags||[]).includes(t)).length;
+  const list = workTag==="全部" ? D.works : D.works.filter(w => (w.tags||[]).includes(workTag));
+  const shown = showAll ? list : list.slice(0, 12);
+  const tilt = [-1.2,.8,-.5,1.1,-.9,.6];
+  const P = D.prices[priceCat] || D.prices[0];
+
+  root.innerHTML = `
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#home">F&amp;F<span>HAIR STYLES</span></a>
+    <a class="btn line" href="${esc(C.lineReserveUrl)}" target="_blank" rel="noopener">線上預約</a>
+  </div>
+  <nav class="route" aria-label="路線圖"><ol>
+    ${[["home","首頁"],["about","關於"],["team","設計師"],["price","價目"],["works","作品集"],["notes","髮知識"],["map","店舖地圖"],["booking","預約"]].map(([h,t])=>`<li><a href="#${h}"><i></i><span>${t}</span></a></li>`).join("")}
+  </ol></nav>
+</header>
+
+<section class="hero grain" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow">TAICHUNG · SINCE 2017</div>
+      <h1 style="--len:${len}"><span>${esc(D.hero.line1)}</span><span>${esc(D.hero.line2)}</span></h1>
+      <p class="sub">${esc(D.hero.sub)}</p>
+      <div class="btns">
+        <a class="btn line" href="${esc(C.lineReserveUrl)}" target="_blank" rel="noopener">LINE 線上預約</a>
+        <a class="btn out" href="#price">先看價目</a>
+      </div>
+      <div class="quick">${D.quick.map(q=>`<div><b>${esc(q.t)}</b>${q.s?`<small>${esc(q.s)}</small>`:""}</div>`).join("")}</div>
+    </div>
+    <figure class="photo">
+      <i class="tape"></i>
+      <img src="${esc(src(D.hero.photo))}" alt="Frida 與 Fat 在店裡">
+      <div class="stamp"><span>SINCE<b>2017</b>台中</span></div>
+      <figcaption>${esc(D.hero.caption)}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="stop c-paper" id="about"><div class="wrap">
+  ${stopHead(1,"關於 F&F",D.about.lead)}
+  <div class="about-grid">
+    <figure class="photo"><i class="tape"></i><img src="${esc(src(D.about.photo))}" alt="Fat 與 Frida 在店內" loading="lazy"></figure>
+    <div class="about-text">
+      <p class="motto">${D.about.motto.map(esc).join("<br>")}</p>
+      ${D.about.paras.map(p=>`<p>${esc(p)}</p>`).join("")}
+      <p class="sign">${esc(D.about.sign)}</p>
+    </div>
+  </div>
+  ${next("#team","下一站：設計師")}
+</div></section>
+
+<section class="stop c-mint grain" id="team"><div class="wrap">
+  ${stopHead(2,"兩位設計師","女生客人請預約 Frida，男生客人請預約 Fat。")}
+  <div class="team">${D.team.map((p,i)=>`
+    <article class="person p${i} paper-card">
+      <img src="${esc(src(p.photo))}" alt="設計師 ${esc(p.name)}" loading="lazy">
+      <div class="body">
+        <span class="for">${esc(p.for)}</span>
+        <h3>${esc(p.name)}</h3>
+        <ul>${p.items.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>
+        <a class="btn sm" href="${esc(C.lineReserveUrl)}" target="_blank" rel="noopener">預約 ${esc(p.name)}</a>
+      </div>
+    </article>`).join("")}</div>
+  ${next("#price","下一站：服務與價目")}
+</div></section>
+
+<section class="stop c-paper" id="price"><div class="wrap">
+  ${stopHead(3,"服務與價目","標示「預約九折」的項目，透過線上預約可享九折。點分類切換。")}
+  <div class="feats">${D.feats.map(f=>`<div class="feat"><b>${esc(f.t)}</b><span>${esc(f.s)}</span></div>`).join("")}</div>
+  <div class="tabs" role="tablist" aria-label="服務分類">${D.prices.map((c,i)=>`<button role="tab" id="pt${i}" data-pc="${i}" aria-selected="${i===priceCat}">${esc(c.cat)}</button>`).join("")}</div>
+  <div class="menu paper-card" role="tabpanel" aria-labelledby="pt${priceCat}">
+    <div class="svc-list">${P.items.map(s=>`
+      <div class="svc">
+        <h3><span>${esc(s.name)}${s.who?`<span class="tag who ${s.who==="Fat"?"fat":""}">${esc(s.who)}</span>`:""}${s.off?'<span class="tag off">預約九折</span>':'<span class="tag no">無預約九折</span>'}</span><small>${esc(s.time)}</small></h3>
+        <ul class="rows">${s.rows.map(r=>`<li><span>${esc(r[0])}</span><span class="dots"></span><span class="p">${money(r[1])}</span></li>`).join("")}</ul>
+        ${s.incl?`<p class="incl">${esc(s.incl)}</p>`:""}
+        ${(s.notes||[]).length?`<ul class="notes">${s.notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:""}
+      </div>`).join("")}</div>
+    ${P.ruler?`<div class="ruler"><b>長度怎麼算？</b><ol><li>髮根</li><li>耳上</li><li>肩上</li><li>胸上</li><li>腰上</li></ol></div>`:""}
+  </div>
+  ${next("#works","下一站：作品集")}
+</div></section>
+
+<section class="stop c-ink grain" id="works"><div class="wrap">
+  ${stopHead(4,"作品集","依長度、項目、色系分類，點選看你想做的樣子。")}
+  <div class="filters" aria-label="作品分類">${tags.map(t=>`<button type="button" data-wt="${esc(t)}" aria-pressed="${t===workTag}">${esc(t)}<small>${counts(t)}</small></button>`).join("")}</div>
+  <div class="works">${shown.map((w,i)=>`<figure class="work" style="--r:${tilt[i%tilt.length]}deg"><img src="${esc(src(w.img))}" alt="${esc(w.title)}" loading="lazy"><figcaption>${esc(w.title)}<span>${esc((w.tags||[]).join("・"))}</span></figcaption></figure>`).join("")}</div>
+  ${list.length>12?`<div class="more"><button type="button" class="btn out" id="moreBtn">${showAll?"收起作品":"看全部 "+list.length+" 款作品"}</button></div>`:""}
+  <div class="works-foot">
+    <span>喜歡哪一款？截圖傳到 ${esc(C.lineService)}，我們幫你看適不適合。</span>
+    <div class="btns">
+      <a class="btn out" href="${esc(C.ig)}" target="_blank" rel="noopener">IG 看更多</a>
+      <a class="btn line" href="${esc(C.lineServiceUrl)}" target="_blank" rel="noopener">傳照片諮詢</a>
+    </div>
+  </div>
+  ${next("#notes","下一站：髮知識")}
+</div></section>
+
+<section class="stop c-mustard grain" id="notes"><div class="wrap">
+  ${stopHead(5,"髮知識","做頭髮之前先懂一點，溝通更快，效果也更好。")}
+  <div class="know">${D.notes.map(n=>`
+    <article class="tip paper-card"><span class="q">${esc(n.q)}</span><h3>${esc(n.t)}</h3><p>${esc(n.p)}</p>
+    ${n.link?`<a class="btn sm out" href="${esc(n.link)}" target="_blank" rel="noopener">看更多</a>`:""}</article>`).join("")}</div>
+  ${next("#map","下一站：店舖地圖")}
+</div></section>
+
+<section class="stop c-paper" id="map"><div class="wrap">
+  ${stopHead(6,"店舖地圖","Frida 兩間店輪流服務，Fat 固定在同一間。出發前先確認地點。")}
+  <div class="map-grid">
+    <div class="map paper-card">${mapSvg(D.shops)}<p class="note">示意圖，只表示兩間店的相對方向；實際路線請點各店的「Google 地圖」。</p></div>
+    <div class="shops">${D.shops.map((s,i)=>`
+      <article class="shop s${i} paper-card">
+        <h3><span class="pin"><b>${i+1}</b></span>${esc(s.name)}</h3>
+        <span class="badge" style="align-self:flex-start">${esc(s.tag)}</span>
+        <dl><dt>地址</dt><dd>${esc(s.address)}</dd><dt>付款</dt><dd>${esc(s.pay)}</dd><dt>停車</dt><dd>${esc(s.parking)}</dd></dl>
+        <div class="btns"><a class="btn sm" href="${esc(s.map)}" target="_blank" rel="noopener">Google 地圖</a></div>
+      </article>`).join("")}</div>
+  </div>
+  <div class="sched">
+    <h4>Frida 每週在哪一間</h4>
+    <div class="week">${fridaWeek.map((p,i)=>`<div class="${p.includes("北")?"n":p.includes("南")?"s":"off"}"><b>${DAYS[i]}</b>${esc(p)}</div>`).join("")}</div>
+    <p>${esc(D.week.fatNote)}</p>
+  </div>
+  ${next("#booking","最後一站：預約")}
+</div></section>
+
+<section class="stop c-brick grain" id="booking"><div class="wrap">
+  ${stopHead(7,"如何預約","24 小時都能在 LINE 線上預約，建議提早 3–7 天。")}
+  <ol class="tickets">
+    <li class="ticket"><h3>加入預約帳號</h3><p>LINE 搜尋 ${esc(C.lineReserve)}，或點下方按鈕。</p></li>
+    <li class="ticket"><h3>選分店與設計師</h3><p>女生客人選 Frida，男生客人選 Fat。</p></li>
+    <li class="ticket"><h3>選服務與時段</h3><p>挑好項目和時間，送出就完成。</p></li>
+    <li class="ticket"><h3>隨時查詢</h3><p>選單「查詢預約」「消費紀錄」都看得到。</p></li>
+  </ol>
+  <div class="accounts">
+    <div class="acct paper-card"><span class="k">① 預約用</span><span class="id">${esc(C.lineReserve)}</span><p>預約、查詢預約與消費紀錄。這是自動系統，無法對話。</p><a class="btn line" href="${esc(C.lineReserveUrl)}" target="_blank" rel="noopener">加入並預約</a></div>
+    <div class="acct paper-card"><span class="k">② 問問題用</span><span class="id">${esc(C.lineService)}</span><p>想先問髮型、髮況或價格？傳照片過來，我們會回覆你。</p><a class="btn" href="${esc(C.lineServiceUrl)}" target="_blank" rel="noopener">加入諮詢</a></div>
+  </div>
+  <div class="rules">${D.rules.map(r=>`<div><b>${esc(r.t)}</b>${esc(r.s)}</div>`).join("")}</div>
+</div></section>
+
+<footer class="foot c-ink grain"><div class="wrap foot-grid">
+  <img src="${esc(src(DATA._card||"img/ff-card.jpg"))}" alt="F&F HAIR STYLES 燙金名片" loading="lazy">
+  <div>
+    <span class="logo">F&amp;F<span>HAIR STYLES</span></span>
+    <dl class="info">
+      ${D.shops.map(s=>`<dt>${esc(s.name)}</dt><dd>${esc(s.address)}</dd>`).join("")}
+      <dt>營業時間</dt><dd>${esc(C.hours)}</dd>
+      <dt>電話</dt><dd>${esc(C.phone)}</dd>
+      <dt>LINE 預約</dt><dd><a href="${esc(C.lineReserveUrl)}" target="_blank" rel="noopener">${esc(C.lineReserve)}</a></dd>
+      <dt>LINE 諮詢</dt><dd><a href="${esc(C.lineServiceUrl)}" target="_blank" rel="noopener">${esc(C.lineService)}</a></dd>
+      <dt>官網</dt><dd><a href="https://${esc(C.web)}/" target="_blank" rel="noopener">${esc(C.web)}</a></dd>
+    </dl>
+  </div>
+</div></footer>
+
+<div class="fab">
+  <a class="btn line" href="${esc(C.lineReserveUrl)}" target="_blank" rel="noopener">線上預約</a>
+  <a class="btn out" href="${esc(C.lineServiceUrl)}" target="_blank" rel="noopener">諮詢</a>
+</div>
+${admin.on ? `<button type="button" class="adm-open" id="admOpen">⚙ 後台</button>` : ""}
+${admin.on && admin.open ? adminHtml() : ""}`;
+
+  root.querySelectorAll("[data-pc]").forEach(b => b.onclick = () => { priceCat = +b.dataset.pc; render(); keep("#price"); });
+  root.querySelectorAll("[data-wt]").forEach(b => b.onclick = () => { workTag = b.dataset.wt; showAll = false; render(); keep("#works"); });
+  const mb = root.querySelector("#moreBtn"); if (mb) mb.onclick = () => { showAll = !showAll; render(); };
+  if (admin.on) bindAdmin();
+  spy();
+}
+function keep(){ /* 切換分類時不跳動 */ }
+
+function mapSvg(shops){
+  const n1 = esc(shops[0] ? shops[0].name : ""), n2 = esc(shops[1] ? shops[1].name : "");
+  return `<svg viewBox="0 0 480 420" role="img" aria-label="兩間店相對位置示意圖">
+  <rect width="480" height="420" fill="#a9cbbb"/>
+  <g fill="#e8dfcc" stroke="#27231f" stroke-width="2"><rect x="24" y="22" width="120" height="86" rx="6"/><rect x="164" y="22" width="132" height="86" rx="6"/><rect x="316" y="22" width="140" height="86" rx="6"/><rect x="24" y="128" width="120" height="110" rx="6"/><rect x="316" y="128" width="140" height="110" rx="6"/><rect x="24" y="258" width="120" height="140" rx="6"/><rect x="164" y="258" width="132" height="140" rx="6"/><rect x="316" y="258" width="140" height="140" rx="6"/></g>
+  <rect x="164" y="128" width="132" height="110" rx="6" fill="#e2b44b" stroke="#27231f" stroke-width="2"/>
+  <text x="230" y="180" text-anchor="middle" font-family="LXGW WenKai TC, serif" font-size="17" fill="#27231f">台中市區</text>
+  <text x="230" y="202" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-size="11" fill="#5a5249">（示意）</text>
+  <path d="M70 410 C 160 330, 300 160, 470 30" fill="none" stroke="#fbf7ee" stroke-width="12" stroke-linecap="round"/>
+  <path d="M70 410 C 160 330, 300 160, 470 30" fill="none" stroke="#27231f" stroke-width="2" stroke-dasharray="10 8"/>
+  <path d="M392 72 C 330 150, 240 230, 104 318" fill="none" stroke="#b4543a" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g transform="translate(392 72)"><path d="M0 0 C -16 -18 -16 -40 0 -40 C 16 -40 16 -18 0 0 Z" fill="#b4543a" stroke="#27231f" stroke-width="2"/><text y="-21" text-anchor="middle" font-family="Josefin Sans, sans-serif" font-weight="700" font-size="13" fill="#fbf7ee">1</text><rect x="-62" y="6" width="124" height="26" rx="13" fill="#fbf7ee" stroke="#27231f" stroke-width="2"/><text y="24" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-weight="700" font-size="13" fill="#27231f">${n1}</text></g>
+  <g transform="translate(104 318)"><path d="M0 0 C -16 -18 -16 -40 0 -40 C 16 -40 16 -18 0 0 Z" fill="#2e4a73" stroke="#27231f" stroke-width="2"/><text y="-21" text-anchor="middle" font-family="Josefin Sans, sans-serif" font-weight="700" font-size="13" fill="#fbf7ee">2</text><rect x="-62" y="6" width="124" height="26" rx="13" fill="#fbf7ee" stroke="#27231f" stroke-width="2"/><text y="24" text-anchor="middle" font-family="Noto Sans TC, sans-serif" font-weight="700" font-size="13" fill="#27231f">${n2}</text></g>
+  <g transform="translate(436 368)" font-family="Josefin Sans, sans-serif" font-weight="700" font-size="12" fill="#27231f" text-anchor="middle"><circle r="18" fill="#fbf7ee" stroke="#27231f" stroke-width="2"/><path d="M0 -13 L5 0 L0 -3 L-5 0 Z" fill="#b4543a"/><text y="12">N</text></g>
+  </svg>`;
+}
+
+/* 路線圖：捲到哪一站就亮哪一站 */
+function spy(){
+  const links = [...root.querySelectorAll(".route a")]; if (!links.length) return;
+  const y = window.scrollY + 140; let idx = 0;
+  links.forEach((a,i) => { const s = document.querySelector(a.getAttribute("href")); if (s && s.offsetTop <= y) idx = i; });
+  links.forEach((a,i) => a.classList.toggle("on", i===idx));
+  const a = links[idx], bar = a.closest("ol"), l = a.parentElement.offsetLeft;
+  if (l < bar.scrollLeft || l + a.offsetWidth > bar.scrollLeft + bar.clientWidth) bar.scrollTo({left: l - 24, behavior: "smooth"});
+}
+window.addEventListener("scroll", spy, {passive:true});
+
+/* =================== 後台（只有擁有者看得到） =================== */
+const admin = {on:false, open:false, tab:"text", msg:"", err:false};
+const TABS = [["text","首頁・關於"],["team","設計師"],["price","價目"],["works","作品集"],["notes","髮知識"],["shop","店家資訊"]];
+const lines = a => (a||[]).join("\n");
+const unlines = s => String(s).split("\n").map(t=>t.trim()).filter(Boolean);
+function fld(label, path, val, type, hint){
+  const v = esc(val);
+  const input = type==="area" ? `<textarea data-p="${path}">${v}</textarea>` : `<input data-p="${path}" value="${v}">`;
+  return `<label class="fld">${esc(label)}${hint?`<span class="hint">${esc(hint)}</span>`:""}${input}</label>`;
+}
+function adminHtml(){
+  const D = DATA; let body = "";
+  if (admin.tab==="text") body = `
+    <h5>首頁</h5>
+    ${fld("標題第一行","hero.line1",D.hero.line1,"","每行建議 10 個字左右，手機會自動縮放")}
+    ${fld("標題第二行","hero.line2",D.hero.line2)}
+    ${fld("介紹文字","hero.sub",D.hero.sub,"area")}
+    ${fld("照片說明","hero.caption",D.hero.caption)}
+    ${D.quick.map((q,i)=>fld("快速資訊 "+(i+1),`quick.${i}.t`,q.t)+fld("快速資訊 "+(i+1)+" 小字（可留空）",`quick.${i}.s`,q.s)).join("")}
+    <h5>關於</h5>
+    ${fld("一句話","about.lead",D.about.lead)}
+    ${fld("標語（一行一句）","about.motto",lines(D.about.motto),"area")}
+    ${fld("內文（一行一段）","about.paras",lines(D.about.paras),"area")}
+    ${fld("結尾","about.sign",D.about.sign)}
+    <h5>特色小卡</h5>
+    ${D.feats.map((f,i)=>fld("特色 "+(i+1)+" 標題",`feats.${i}.t`,f.t)+fld("特色 "+(i+1)+" 說明",`feats.${i}.s`,f.s)).join("")}`;
+  if (admin.tab==="team") body = D.team.map((p,i)=>`<div class="box"><div class="box-h"><b>${esc(p.name)}</b></div>
+    ${fld("名字",`team.${i}.name`,p.name)}${fld("標籤",`team.${i}.for`,p.for)}${fld("介紹（一行一項）",`team.${i}.items`,lines(p.items),"area")}</div>`).join("");
+  if (admin.tab==="price") body = D.prices.map((c,ci)=>`<h5>${esc(c.cat)}</h5>${c.items.map((s,si)=>`
+    <div class="box"><div class="box-h"><b>${esc(s.name)||"新項目"}</b><span><button class="mini" data-act="pup" data-c="${ci}" data-i="${si}">上移</button> <button class="mini del" data-act="pdel" data-c="${ci}" data-i="${si}">刪除</button></span></div>
+    ${fld("項目名稱",`prices.${ci}.items.${si}.name`,s.name)}
+    ${fld("時間",`prices.${ci}.items.${si}.time`,s.time)}
+    <label class="fld">設計師<select data-p="prices.${ci}.items.${si}.who">${["","Frida","Fat"].map(o=>`<option value="${o}" ${s.who===o?"selected":""}>${o||"不標示"}</option>`).join("")}</select></label>
+    <label class="fld">預約九折<select data-p="prices.${ci}.items.${si}.off" data-bool="1"><option value="1" ${s.off?"selected":""}>有預約九折</option><option value="0" ${!s.off?"selected":""}>無預約九折</option></select></label>
+    ${fld("價格（一行一個：名稱 價格）",`prices.${ci}.items.${si}.rows`,s.rows.map(r=>r[0]+" "+r[1]).join("\n"),"area","例：肩上 3000")}
+    ${fld("包含內容",`prices.${ci}.items.${si}.incl`,s.incl)}
+    ${fld("備註（一行一條）",`prices.${ci}.items.${si}.notes`,lines(s.notes),"area")}
+    </div>`).join("")}<button class="mini" data-act="padd" data-c="${ci}">＋ 新增「${esc(c.cat)}」項目</button>`).join("");
+  if (admin.tab==="works") body = `
+    <label class="fld">新增作品照片<span class="hint">可一次選多張，會自動裁成直式並壓縮</span><input type="file" accept="image/*" multiple id="admUpload"></label>
+    <label class="fld">分類標籤（用「、」分隔）<input data-p="workTags" value="${esc(D.workTags.join("、"))}"></label>
+    ${D.works.map((w,i)=>`<div class="box wk"><img src="${esc(src(w.img))}" alt=""><div style="display:flex;flex-direction:column;gap:8px;min-width:0">
+      ${fld("作品名稱",`works.${i}.title`,w.title)}
+      <div class="chk">${D.workTags.map(t=>`<label><input type="checkbox" data-wtag="${i}" value="${esc(t)}" ${(w.tags||[]).includes(t)?"checked":""}>${esc(t)}</label>`).join("")}</div>
+      <span><button class="mini" data-act="wup" data-i="${i}">上移</button> <button class="mini del" data-act="wdel" data-i="${i}">刪除</button></span>
+    </div></div>`).join("")}`;
+  if (admin.tab==="notes") body = D.notes.map((n,i)=>`<div class="box"><div class="box-h"><b>${esc(n.q)}</b><button class="mini del" data-act="ndel" data-i="${i}">刪除</button></div>
+    ${fld("小標",`notes.${i}.q`,n.q)}${fld("標題",`notes.${i}.t`,n.t)}${fld("內容",`notes.${i}.p`,n.p,"area")}${fld("延伸連結（可留空，例如 IG 貼文）",`notes.${i}.link`,n.link)}</div>`).join("") + `<button class="mini" data-act="nadd">＋ 新增一則髮知識</button>`;
+  if (admin.tab==="shop") { const C = D.contact; body = `
+    <h5>聯絡資訊</h5>
+    ${fld("營業時間","contact.hours",C.hours)}${fld("電話","contact.phone",C.phone)}
+    ${fld("LINE 預約 ID","contact.lineReserve",C.lineReserve)}${fld("LINE 預約連結","contact.lineReserveUrl",C.lineReserveUrl)}
+    ${fld("LINE 諮詢 ID","contact.lineService",C.lineService)}${fld("LINE 諮詢連結","contact.lineServiceUrl",C.lineServiceUrl)}
+    ${fld("官網網址","contact.web",C.web)}${fld("Instagram 連結","contact.ig",C.ig)}
+    ${D.shops.map((s,i)=>`<h5>${esc(s.name)}</h5>${fld("店名",`shops.${i}.name`,s.name)}${fld("服務說明",`shops.${i}.tag`,s.tag)}${fld("地址",`shops.${i}.address`,s.address)}${fld("付款方式",`shops.${i}.pay`,s.pay)}${fld("停車",`shops.${i}.parking`,s.parking)}${fld("Google 地圖連結",`shops.${i}.map`,s.map)}`).join("")}
+    <h5>Frida 每週據點</h5>
+    ${DAYS.map((d,i)=>fld("週"+d,`week.frida.${i}`,D.week.frida[i],"","填「北區」「南屯」或「公休」")).join("")}
+    ${fld("Fat 說明","week.fatNote",D.week.fatNote)}
+    <h5>預約規則</h5>
+    ${D.rules.map((r,i)=>fld("規則 "+(i+1)+" 標題",`rules.${i}.t`,r.t)+fld("規則 "+(i+1)+" 說明",`rules.${i}.s`,r.s)).join("")}`; }
+  return `<div class="adm" id="adm"><div class="adm-panel" role="dialog" aria-label="後台編輯">
+    <div class="adm-head"><b>F&amp;F 後台・只有你看得到</b><button type="button" id="admClose">關閉</button></div>
+    <div class="adm-tabs">${TABS.map(([k,t])=>`<button type="button" data-tab="${k}" aria-pressed="${admin.tab===k}">${t}</button>`).join("")}</div>
+    <div class="adm-body" id="admBody">${body}</div>
+    <div class="adm-foot">
+      <button type="button" class="btn" id="admSave">${dirty?"儲存並更新網頁":"目前已是最新"}</button>
+      <button type="button" class="btn out" id="admExport">下載 WordPress 用網頁檔</button>
+      <span class="adm-msg ${admin.err?"err":""}" id="admMsg">${esc(admin.msg || (dirty?"有尚未儲存的修改。":"修改後按「儲存並更新網頁」。"))}</span>
+    </div></div></div>`;
+}
+function setPath(obj, path, val){
+  const ks = path.split("."); let o = obj;
+  for (let i=0;i<ks.length-1;i++) o = o[ks[i]];
+  o[ks[ks.length-1]] = val;
+}
+function convert(path, el){
+  const v = el.value;
+  if (el.dataset.bool) return v==="1";
+  if (/^prices\.\d+\.items\.\d+\.rows$/.test(path)) return unlines(v).map(l=>{ const m = l.match(/^(.*?)[\s　:：]+\$?([\d,]+)$/); return m ? [m[1].trim(), +m[2].replace(/,/g,"")] : [l, 0]; });
+  if (/(\.items|\.notes|about\.motto|about\.paras)$/.test(path) && el.tagName==="TEXTAREA") return unlines(v);
+  if (path==="workTags") return v.split(/[、,，]/).map(t=>t.trim()).filter(Boolean);
+  return v;
+}
+let liveTimer = null;
+function bindAdmin(){
+  const o = root.querySelector("#admOpen"); if (o) o.onclick = () => { admin.open = true; render(); };
+  const panel = root.querySelector("#adm"); if (!panel) return;
+  const bodyEl = root.querySelector("#admBody");
+  if (admin.scroll) bodyEl.scrollTop = admin.scroll;
+  bodyEl.onscroll = () => admin.scroll = bodyEl.scrollTop;
+  root.querySelector("#admClose").onclick = () => { admin.open = false; render(); };
+  panel.onclick = e => { if (e.target === panel) { admin.open = false; render(); } };
+  root.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { admin.tab = b.dataset.tab; admin.scroll = 0; render(); });
+  bodyEl.querySelectorAll("[data-p]").forEach(el => {
+    el.addEventListener("input", () => { setPath(DATA, el.dataset.p, convert(el.dataset.p, el)); markDirty(); });
+    el.addEventListener("change", () => { setPath(DATA, el.dataset.p, convert(el.dataset.p, el)); markDirty(); rerender(); });
+  });
+  bodyEl.querySelectorAll("[data-wtag]").forEach(cb => cb.onchange = () => {
+    const w = DATA.works[+cb.dataset.wtag]; const s = new Set(w.tags||[]);
+    cb.checked ? s.add(cb.value) : s.delete(cb.value); w.tags = DATA.workTags.filter(t=>s.has(t)); markDirty(); rerender();
+  });
+  bodyEl.querySelectorAll("[data-act]").forEach(b => b.onclick = () => {
+    const a = b.dataset.act, i = +b.dataset.i, c = +b.dataset.c;
+    const swap = (arr,k) => { if (k>0) [arr[k-1],arr[k]] = [arr[k],arr[k-1]]; };
+    if (a==="pdel") DATA.prices[c].items.splice(i,1);
+    if (a==="pup") swap(DATA.prices[c].items,i);
+    if (a==="padd") DATA.prices[c].items.push({name:"新項目",who:"",time:"",off:true,rows:[["",0]],incl:"",notes:[]});
+    if (a==="wdel") DATA.works.splice(i,1);
+    if (a==="wup") swap(DATA.works,i);
+    if (a==="ndel") DATA.notes.splice(i,1);
+    if (a==="nadd") DATA.notes.push({q:"Q"+(DATA.notes.length+1),t:"新的髮知識",p:"",link:""});
+    markDirty(); render();
+  });
+  const up = root.querySelector("#admUpload"); if (up) up.onchange = async () => {
+    const files = [...up.files];
+    for (const f of files) {
+      try {
+        const blob = await toJpeg(f);
+        const path = "img/u" + Date.now() + Math.floor(Math.random()*1000) + ".jpg";
+        newFiles[path] = blob; blobUrls[path] = URL.createObjectURL(blob);
+        DATA.works.unshift({img:path, title:"新作品", tags:[]});
+      } catch(e) { admin.msg = "有一張照片讀不進來，請換成 JPG 或 PNG 再試。"; admin.err = true; }
+    }
+    markDirty(); render();
+  };
+  root.querySelector("#admSave").onclick = save;
+  root.querySelector("#admExport").onclick = exportHtml;
+}
+function markDirty(){ dirty = true; admin.err = false; admin.msg = "";
+  const s = root.querySelector("#admSave"), m = root.querySelector("#admMsg");
+  if (s) s.textContent = "儲存並更新網頁"; if (m) { m.textContent = "有尚未儲存的修改。"; m.className = "adm-msg"; } }
+function rerender(){ clearTimeout(liveTimer); liveTimer = setTimeout(render, 250); }
+function toJpeg(file){
+  return new Promise((res, rej) => {
+    const img = new Image(); const u = URL.createObjectURL(file);
+    img.onload = () => {
+      const W = 480, H = 600, c = document.createElement("canvas"); c.width = W; c.height = H;
+      const r = Math.max(W/img.width, H/img.height), w = img.width*r, h = img.height*r;
+      c.getContext("2d").drawImage(img, (W-w)/2, (H-h)/2, w, h);
+      URL.revokeObjectURL(u); c.toBlob(b => b ? res(b) : rej(), "image/jpeg", .72);
+    };
+    img.onerror = rej; img.src = u;
+  });
+}
+async function save(){
+  if (!dirty) return;
+  const msg = (t, err) => { admin.msg = t; admin.err = !!err; const m = root.querySelector("#admMsg"); if (m) { m.textContent = t; m.className = "adm-msg" + (err?" err":""); } };
+  msg("儲存中…");
+  try {
+    const art = await window.claude.use("artifact");
+    if (!art) return msg("這個畫面無法儲存。請在 Claude 裡打開這個網頁再試一次。", true);
+    const files = {"data.json": {content: JSON.stringify(DATA, null, 1), contentType: "application/json"}};
+    for (const p in newFiles) files[p] = newFiles[p];
+    await art.publish(files);
+    for (const p in newFiles) delete newFiles[p];
+    dirty = false; msg("已儲存，網頁已更新。要放到 WordPress，請再按「下載 WordPress 用網頁檔」。");
+    const s = root.querySelector("#admSave"); if (s) s.textContent = "目前已是最新";
+  } catch(e) {
+    const c = e && e.code;
+    if (c==="conflict") msg("網頁剛被其他地方更新過，畫面會重新載入，請再改一次。", true);
+    else if (c==="not_writer" || c==="not_granted") msg("你目前沒有編輯權限，無法儲存。", true);
+    else if (c==="capability_disabled") msg("網頁設為公開分享時無法從這裡儲存。請先關閉公開分享再改。", true);
+    else msg("儲存沒有成功（" + (c||"未知原因") + "），請稍後再試。", true);
+  }
+}
+function toDataUrl(blob){ return new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(blob); }); }
+async function exportHtml(){
+  const m = root.querySelector("#admMsg"); const say = (t,err) => { if (m) { m.textContent = t; m.className = "adm-msg"+(err?" err":""); } };
+  say("正在打包網頁和照片…");
+  try {
+    const copy = JSON.parse(JSON.stringify(DATA));
+    const cache = {};
+    const inline = async p => { if (!p || p.startsWith("data:") || /^https?:/.test(p)) return p;
+      if (cache[p]) return cache[p];
+      const b = newFiles[p] || await (await fetch(p)).blob(); return cache[p] = await toDataUrl(b); };
+    copy.hero.photo = await inline(copy.hero.photo); copy.about.photo = await inline(copy.about.photo);
+    for (const t of copy.team) t.photo = await inline(t.photo);
+    for (const w of copy.works) w.img = await inline(w.img);
+    copy._card = await inline("img/card_dark.jpg");
+    const style = document.getElementById("ff-style").outerHTML;
+    const app = document.getElementById("ff-app").textContent;
+    const fonts = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Josefin+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">';
+    const html = `<!-- F&F HAIR STYLES 官網：整段貼進 WordPress / Elementor 的「HTML」元件 -->\n${fonts}\n${style}\n<div class="ffx" id="ffroot"></div>\n<script>window.FF_INLINE_DATA=${JSON.stringify(copy).replace(/</g,"\\u003c")};<\/script>\n<script>${app}<\/script>\n`;
+    const dl = await window.claude.use("downloads");
+    if (!dl) return say("這個畫面無法下載檔案。", true);
+    await dl.save({filename: "ff-hairstyles-wordpress.html", data: html});
+    say("已下載。打開 WordPress 頁面的 HTML 元件，把檔案內容整段貼上即可。");
+  } catch(e) { say("下載沒有完成" + (e && e.code ? "（" + e.code + "）" : "") + "。", true); }
+}
+
+/* =================== 啟動 =================== */
+async function boot(){
+  if (window.FF_INLINE_DATA) { DATA = window.FF_INLINE_DATA; if (DATA._card) blobUrls["img/card_dark.jpg"] = DATA._card; }
+  else {
+    try { const r = await fetch("data.json", {cache:"no-store"}); if (!r.ok) throw 0; DATA = await r.json(); }
+    catch(e) { const s = document.getElementById("ff-seed"); DATA = s ? JSON.parse(s.textContent) : null; }
+  }
+  if (!DATA) { root.innerHTML = '<p style="padding:40px 20px">內容載入失敗，請重新整理頁面。</p>'; return; }
+  render();
+  if (window.claude && window.claude.use) {
+    try { const u = await window.claude.use("user");
+      if (u && (await u.isOwner() || await u.canEdit())) { admin.on = true; render(); } } catch(e) {}
+  }
+}
+boot();
+})();
+</script>
+</body>
+</html>
