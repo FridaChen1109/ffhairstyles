@@ -7,7 +7,7 @@
 <meta name="description" content="F&F HAIR STYLES｜台中完全預約制髮廊。女生客人預約 Frida、男生客人預約 Fat。北區育強店、南屯彼時店。LINE 線上預約 @ffreserve。">
 <meta property="og:title" content="F&F HAIR STYLES｜台中預約制髮廊">
 <meta property="og:description" content="完全預約制，女生找 Frida、男生找 Fat。北區育強店・南屯彼時店。">
-<meta property="og:image" content="img/ff-retro.jpg">
+<meta property="og:image" content="img/ff-hero.jpg">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Josefin+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style id="ff-style">
@@ -115,7 +115,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 /* 設計師 */
 .ffx .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,32px)}
 .ffx .person{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
-.ffx .person img{width:100%;height:100%;object-fit:cover;border-right:2px solid var(--ink);aspect-ratio:4/5}
+.ffx .person img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;border-right:2px solid var(--ink);aspect-ratio:4/5}
+.ffx .days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2.4vw,26px);margin:clamp(36px,5vw,56px) 0 8px}
+.ffx .day{margin:0;background:var(--card);padding:8px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transform:rotate(var(--r))}
+.ffx .day img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%;display:block}
+.ffx .person.p0 img{object-position:50% 42%}
+.ffx .day figcaption{font-family:var(--f-hand);font-size:.92rem;text-align:center;margin-top:8px}
+@media (max-width:860px){.ffx .days{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ffx .person .body{padding:20px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
 .ffx .person .for{align-self:flex-start;font-size:.82rem;font-weight:700;padding:2px 12px;border-radius:999px;background:var(--brick);color:var(--card)}
 .ffx .person.p1 .for{background:var(--blue)}
@@ -327,7 +333,7 @@ function render(){
 <section class="hero grain" id="home">
   <div class="wrap hero-grid">
     <div class="hero-text">
-      <div class="eyebrow">TAICHUNG · SINCE 2017</div>
+      <div class="eyebrow">TAICHUNG · SINCE 2018</div>
       <h1 style="--len:${len}"><span>${esc(D.hero.line1)}</span><span>${esc(D.hero.line2)}</span></h1>
       <p class="sub">${esc(D.hero.sub)}</p>
       <div class="btns">
@@ -338,9 +344,9 @@ function render(){
     </div>
     <figure class="photo">
       <i class="tape"></i>
-      <img src="${esc(src(D.hero.photo))}" alt="Frida 與 Fat 在店裡">
-      <div class="stamp"><span>SINCE<b>2017</b>台中</span></div>
-      <figcaption>${esc(D.hero.caption)}</figcaption>
+      <img src="${esc(src(D.hero.photo))}" alt="Frida 與 Fat">
+      <div class="stamp"><span>SINCE<b>2018</b>台中</span></div>
+      ${D.hero.caption?`<figcaption>${esc(D.hero.caption)}</figcaption>`:""}
     </figure>
   </div>
 </section>
@@ -355,6 +361,7 @@ function render(){
       <p class="sign">${esc(D.about.sign)}</p>
     </div>
   </div>
+  ${(D.about.gallery||[]).length?`<div class="days">${D.about.gallery.map((g,i)=>`<figure class="day" style="--r:${[-2,1.5,-1,2][i%4]}deg"><img src="${esc(src(g.img))}" alt="F&F HAIR STYLES" loading="lazy">${g.t?`<figcaption>${esc(g.t)}</figcaption>`:""}</figure>`).join("")}</div>`:""}
   ${next("#team","下一站：設計師")}
 </div></section>
 

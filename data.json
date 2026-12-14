@@ -3,8 +3,8 @@
   "line1": "不急著替好看下定義，",
   "line2": "也不替生活貼上標籤。",
   "sub": "F&F HAIR STYLES 是 Frida 和 Fat 的小髮廊，完全預約制。女生客人請預約 Frida，男生客人請預約 Fat，從頭到尾都是同一位設計師。",
-  "photo": "img/ff-retro.jpg",
-  "caption": "Fat & Frida，在店裡的某個下午。"
+  "photo": "img/ff-hero.jpg",
+  "caption": ""
  },
  "quick": [
   {
@@ -29,11 +29,29 @@
    "用心做到彼此相容。"
   ],
   "paras": [
-   "F&F HAIR STYLES 是 Frida 與 Fat 這對夫妻在 2017 年於台中開的髮廊。",
+   "F&F HAIR STYLES 是 Frida 與 Fat 這對夫妻在 2018 年於台中開的髮廊。",
    "我們把店做得小小的，採完全預約制。從諮詢、洗髮到最後的造型，都是同一位設計師陪你完成，不轉手、不趕場。"
   ],
   "sign": "「我在 F&F HAIR STYLES 呦～」這是我們最想聽到的一句話。",
-  "photo": "img/ff-couple.jpg"
+  "photo": "img/ff-couple.jpg",
+  "gallery": [
+   {
+    "img": "img/ff-day1.jpg",
+    "t": ""
+   },
+   {
+    "img": "img/ff-day2.jpg",
+    "t": ""
+   },
+   {
+    "img": "img/ff-day3.jpg",
+    "t": ""
+   },
+   {
+    "img": "img/ff-day4.jpg",
+    "t": ""
+   }
+  ]
  },
  "team": [
   {
