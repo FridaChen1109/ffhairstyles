@@ -54,7 +54,7 @@ const PRICE={
  perm:{name:"客製化燙髮",byLen:[3500,4000,5000,6000],incl:"含洗髮、剪髮、燙後護髮"},
  color:{name:"單色染髮",byLen:[2500,3000,3500,4000],incl:"含染前頭皮隔離、染後護髮、修瀏海"},
  bleach:{name:"漂髮",byLen:[2500,3000,3500,4000],incl:"含漂前頭皮隔離、漂後護髮、修瀏海"},
- treat:{name:"髮質護理（哥德式／黑曜光）",rows:[["不分長度",2000]],incl:"含洗髮、修瀏海，贈居家護理一份"},
+ treat:{name:"髮質護理（哥德式護髮）",rows:[["不分長度",2000]],incl:"含洗髮、修瀏海，贈居家護理一份"},
  scalp:{name:"輕質頭皮護理",rows:[["單做",800]],incl:"火山泥碳酸敷泥溫和去角質"},
  cut_m:{name:"男生剪髮",rows:[["男生剪髮",1000]],incl:"含洗髮、輕質頭皮護理（火山泥碳酸敷泥）"}
 };
@@ -93,7 +93,7 @@ function result(){let tag,name,why,svc=[],extra=[],ask=false,who;
   const w={cut:"從線條和長度著手，剪出好整理、順著你髮流的形狀。",perm:"依你的長度和想要的捲度客製，燙出自然的蓬鬆感。",color:"先做頭皮隔離再上色，染後附護髮，讓顏色漂亮也照顧到頭皮。",bleach:"漂髮前一定先做頭皮隔離，漂後護髮，適合想要更淺或特殊色的你。",treat:"先把髮質養好，之後不管剪、燙、染，效果都會更好。"};
   why=w[a.goal];
   if(a.cond==="oily") extra.push(["加購輕質頭皮護理","+$300","預約剪燙染時加購，火山泥碳酸敷泥溫和去角質"]);
-  if((a.cond==="damaged"||a.cond==="dry")&&a.goal!=="treat") extra.push(["可搭配髮質護理",money(2000),"哥德式／黑曜光護髮，贈居家護理一份"]);
+  if((a.cond==="damaged"||a.cond==="dry")&&a.goal!=="treat") extra.push(["可搭配髮質護理",money(2000),"哥德式護髮，贈居家護理一份"]);
   if(a.time==="low"&&a.goal==="perm") why+=" 你希望整理簡單，可以跟 Frida 說想要「吹乾就有型」的捲度。";
   if(a.time==="low"&&a.goal==="cut") why+=" 你希望整理簡單，剪的時候會以「吹乾就好看」為方向。";
  }else{who="Fat";tag="男生客人・預約 Fat";svc.push(PRICE.cut_m);name="男生剪髮";
