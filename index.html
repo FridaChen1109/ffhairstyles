@@ -126,6 +126,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .ffx .person .for{align-self:flex-start;font-size:.82rem;font-weight:700;padding:2px 12px;border-radius:999px;background:var(--brick);color:var(--card)}
 .ffx .person.p1 .for{background:var(--blue)}
 .ffx .person h3{font-family:var(--f-latin);font-weight:700;font-size:2rem;margin:0;line-height:1;letter-spacing:.06em}
+.ffx .person .since{margin:0;font-size:.8rem;font-weight:700;opacity:.75;line-height:1.5}
+.ffx .person .quote{margin:2px 0 0;font-family:var(--f-hand);font-size:1.05rem;line-height:1.55;color:var(--brick)}
+.ffx .person.p1 .quote{color:var(--blue)}
+.ffx .person .bio{margin:0;font-size:.88rem;line-height:1.75}
 .ffx .person ul{list-style:none;padding:0;margin:0;font-size:.9rem}
 .ffx .person li{padding:5px 0;border-top:1.5px dashed var(--line)}
 .ffx .person .btn{margin-top:auto;align-self:flex-start}
@@ -373,6 +377,9 @@ function render(){
       <div class="body">
         <span class="for">${esc(p.for)}</span>
         <h3>${esc(p.name)}</h3>
+        ${p.since?`<p class="since">${esc(p.since)}｜${esc(p.role||"")}</p>`:""}
+        ${p.quote?`<p class="quote">「${esc(p.quote)}」</p>`:""}
+        ${p.bio?`<p class="bio">${esc(p.bio)}</p>`:""}
         <ul>${p.items.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>
         <a class="btn sm" href="${esc(C.lineReserveUrl)}" target="_blank" rel="noopener">預約 ${esc(p.name)}</a>
       </div>
