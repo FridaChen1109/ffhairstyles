@@ -874,5 +874,25 @@
       "slug": "剪頭髮",
       "t": "多久剪一次頭髮？建議週期"
     }
-  ]
+  ],
+  "yelley": {
+    "title": "居家髮品推薦｜野里 YELLEY",
+    "lead": "在家洗頭，是沙龍效果能不能延續的關鍵。這是我們自己的洗髮品牌，依頭皮狀況選一瓶就好。",
+    "items": [
+      [
+        "控油",
+        "油性頭皮、容易扁塌出油"
+      ],
+      [
+        "保水",
+        "乾燥頭皮、燙染後髮質"
+      ],
+      [
+        "蓬鬆",
+        "細軟髮、想要髮根有份量"
+      ]
+    ],
+    "url": "https://www.yelleyyelleyyelley.com/?utm_source=ffhairstyles&utm_medium=referral&utm_campaign=ff_site",
+    "btn": "到野里官網看看"
+  }
 }
