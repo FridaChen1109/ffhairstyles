@@ -157,6 +157,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .ffx .rows .dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-8px)}
 .ffx .rows .p{font-family:var(--f-latin);font-weight:700;font-variant-numeric:tabular-nums;font-size:1.08rem}
 .ffx .incl{font-size:.84rem;margin:8px 0 0;color:var(--ink-2)}
+.ffx .reads{margin-top:22px;padding:18px 20px}
+.ffx .reads h3{margin:0 0 8px}
+.ffx .reads ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 24px}
+.ffx .reads li{border-top:1.5px dashed var(--line,#cbbf9f)}
+.ffx .reads a{display:flex;gap:10px;align-items:baseline;padding:9px 0;text-decoration:none;color:var(--ink);font-weight:700;font-size:.95rem}
+.ffx .reads a:hover{color:var(--brick)}
+.ffx .rtag{flex:none;font-size:.72rem;padding:1px 8px;border-radius:999px;background:var(--ink);color:var(--card,#fbf7ee)}
 .ffx .notes{list-style:none;padding:0;margin:4px 0 0;font-size:.82rem;color:var(--ink-2)}
 .ffx .notes li::before{content:"＊";color:var(--brick)}
 .ffx .tag{display:inline-block;font-family:var(--f-body);font-size:.7rem;font-weight:700;padding:0 8px;border-radius:999px;margin-left:6px;vertical-align:4px;line-height:1.8;letter-spacing:0}
@@ -425,6 +432,7 @@ function render(){
   <div class="know">${D.notes.map(n=>`
     <article class="tip paper-card"><span class="q">${esc(n.q)}</span><h3>${esc(n.t)}</h3><p>${esc(n.p)}</p>
     ${n.link?`<a class="btn sm out" href="${esc(n.link)}" target="_blank" rel="noopener">看更多</a>`:""}</article>`).join("")}</div>
+  ${(D.articles||[]).length?`<div class="reads paper-card"><h3>髮型文章・延伸閱讀</h3><ul>${D.articles.map(a=>`<li><a href="/${encodeURI(a.slug)}/"><span class="rtag">${esc(a.tag)}</span>${esc(a.t)}</a></li>`).join("")}</ul></div>`:""}
   ${next("#map","下一站：店舖地圖")}
 </div></section>
 
